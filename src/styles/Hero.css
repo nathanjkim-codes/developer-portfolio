@@ -1,0 +1,91 @@
+.site-hero {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 100px 40px;
+  background: #f5f4f0;
+  min-height: 70vh;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.role {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #777777;
+  margin-bottom: 24px;
+}
+
+.name {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #171717;
+  margin-bottom: 24px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #555555;
+  max-width: 520px;
+  margin-bottom: 32px;
+}
+
+.view-my-work,
+.contact {
+  display: inline-block;
+  padding: 14px 24px;
+  margin-right: 12px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+.view-my-work {
+  background: #171717;
+  color: #ffffff;
+}
+
+.contact {
+  border: 1px solid #171717;
+  color: #171717;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-photo {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .site-hero {
+    flex-direction: column;
+    padding: 60px 24px;
+    gap: 40px;
+  }
+
+  .name {
+    font-size: 38px;
+  }
+
+  .hero-content,
+  .hero-image {
+    width: 100%;
+  }
+}
