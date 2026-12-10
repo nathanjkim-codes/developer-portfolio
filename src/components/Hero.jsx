@@ -1,3 +1,6 @@
+import "../styles/Hero.css";
+import profileImage from "../assets/profile.png";
+
 export function Hero() {
   return (
     <section className="site-hero">
@@ -16,7 +19,7 @@ export function Hero() {
       </div>
 
       <div className="hero-image">
-        {/* <img src="" alt="profile-photo" className="profile-photo"/> */}
+        <img src={profileImage} alt="profile-photo" className="profile-photo" />
       </div>
     </section>
   );
