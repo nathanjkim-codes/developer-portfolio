@@ -21,6 +21,11 @@ export function Hero() {
       <div className="hero-image">
         <img src={profileImage} alt="profile-photo" className="profile-photo" />
       </div>
+
+      <a href="#work" className="scroll-explore">
+        <span className="scroll-arrow">↓</span>
+        <span>SCROLL TO EXPLORE</span>
+      </a>
     </section>
   );
 }

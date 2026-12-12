@@ -65,6 +65,29 @@
   align-items: center;
 }
 
+.site-hero {
+  position: relative;
+}
+.scroll-explore {
+  position: absolute;
+  bottom: 130px;
+  left: 90px;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  text-decoration: none;
+  color: #777777;
+  font-size: 14px;
+  letter-spacing: 4px;
+}
+
+.scroll-arrow {
+  font-size: 30px;
+  color: #171717;
+}
+
 .profile-photo {
   width: 100%;
   max-width: 400px;
